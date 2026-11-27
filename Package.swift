@@ -48,7 +48,7 @@ let package = Package(
     .binaryTarget(
       name: "LineAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/line/LineAdapter-3.1.2.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/line/LineAdapter-3.1.2.1.zip",
       checksum: "7e25c48abb5b5e60bf414bd55fd4899db098a02334ec66472d045bb7698322e3"
     ),
   ]
