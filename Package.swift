@@ -49,7 +49,7 @@ let package = Package(
       name: "LineAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/line/LineAdapter-3.1.2.1.zip",
-      checksum: "7e25c48abb5b5e60bf414bd55fd4899db098a02334ec66472d045bb7698322e3"
+      checksum: "192cfa8b967c0e3d183d8e6f2e9defc9102ba039fd5b04d54f18bf8590837c1c"
     ),
   ]
 )
